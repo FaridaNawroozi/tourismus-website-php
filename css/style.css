@@ -1,0 +1,548 @@
+@font-face {
+    src: url("../fonts/IRANSans.ttf");
+    font-family: iransanse;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: iransanse !important;
+}
+
+.center {
+    width: 1000px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.headerTop {
+    background-color: #f3f4f6;
+}
+
+.headerTop ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    /*overflow: hidden;*/
+    /*background-color: #f3f4f6;*/
+}
+
+.headerTop ul li a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #555555;
+    font-family: iransanse;
+    /*border-right: 1px solid #ddd;*/
+}
+
+div.headerTop ul li a :last-of-type {
+    border: none;
+}
+
+@media (min-width: 768px) {
+    .headerTop ul li {
+        display: inline-block;
+        border-right: 1px solid #ddd;
+    }
+
+    .headerTop ul li:first-child {
+        border: none;
+    }
+
+    .headerTop ul li a {
+        padding: 12px 12px;
+        transition: all 0.5s;
+    }
+
+    .headerTop ul li a:hover {
+        color: #000000;
+    }
+
+    .menu ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    .menu ul li {
+        display: inline-block;
+    }
+
+    .menu ul li a {
+        display: block;
+        padding: 25px 15px;
+        transition: all 0.5s;
+    }
+
+    .menu ul li:hover {
+        /*border-bottom: 2px solid #019ee1;*/
+    }
+
+    .menu ul li a:hover {
+        color: #019ee1;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    .menu {
+        border-bottom: 1px solid #ddd;
+        border-top: 1px solid #ddd;
+    }
+
+    .menu .submenu {
+        display: none;
+    }
+
+    .menu ul li:hover .submenu {
+        display: block;
+        position: absolute;
+        z-index: 999999;
+        width: 200px;
+        text-align: center;
+    }
+
+    .submenu > li {
+        display: block !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .headerTop ul li a {
+        display: block;
+        text-align: center;
+        padding: 8px;
+        border-bottom: 1px solid #dddddd;
+        transition: all 0.5s;
+        /*float: none;*/
+    }
+
+    .headerTop form input[type=search], .headerTop button {
+        display: none;
+    }
+
+    .center {
+        width: 100%;
+    }
+
+    .headerTop ul li a:hover {
+        background-color: #eaebed;
+    }
+
+    .menu ul {
+        padding: 18px 2px;
+    }
+
+    .menu ul li {
+        display: none;
+        padding: 4px 0px;
+    }
+
+    .menu ul li:hover {
+        background-color: #eff4ff;
+    }
+
+    .logo-pic {
+        width: 90px;
+        position: absolute;
+        top: -7px;
+        left: 24px;
+    }
+
+    .menu ul li a {
+        padding: 10px 22px;
+    }
+
+    .menu-btn {
+        position: absolute;
+        top: 0px;
+        color: #555555;
+        padding: 2px 22px;
+        font-size: large;
+    }
+
+    .menu {
+        box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.1);
+    }
+}
+
+.headerTop form input[type=search] {
+    position: absolute;
+    padding: 6px;
+    border: none;
+    outline: none;
+    left: 34px;
+    top: 6px;
+    border-radius: 3px;
+}
+
+.headerTop button {
+    padding: 4px 9px;
+    background: #f3f4f6;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    left: 0px;
+    top: 6px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #555555;
+    font-family: iransanse;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.carousel {
+    /*background: #2f4357;*/
+    /*margin-top: 20px;*/
+}
+
+.carousel .item {
+    min-height: 280px; /* Prevent carousel from being distorted if for some reason image doesn't load */
+}
+
+.carousel .item img {
+    margin: 0 auto; /* Align slide image horizontally center */
+    width: 100%;
+}
+
+.bs-example {
+    margin: 0px;
+}
+
+@media not all, (-webkit-transform-3d) {
+    .carousel-inner > .item.active, .carousel-inner > .item.next.left, .carousel-inner > .item.prev.right {
+        left: 0;
+        -webkit-transform: translate3d(0, 0, 0);
+        transform: translate3d(0, 0, 0);
+        z-index: -3;
+    }
+}
+
+img {
+    vertical-align: text-top;
+}
+
+.sel-Option {
+    background-color: #f3f4f6;
+    padding: 16px;
+}
+
+.fade-line {
+    margin: 65px 0;
+    height: 2px;
+    background: #555555;
+    background: linear-gradient(90deg, #fff, #555, #fff);
+}
+
+.fade-line:before {
+    content: "ولسوالی ها";
+    display: inline-block;
+    position: relative;
+    top: -34px;
+    font-size: 1.5em;
+    padding: 19px 1.75em;
+    background-size: 90px 90px;
+    height: 50px;
+    background-color: white;
+    right: 50%;
+    transform: translateX(50%);
+    font-family: iransanse;
+}
+
+.fade-line5 {
+    margin: 65px 0;
+    height: 2px;
+    background: #555555;
+    background: linear-gradient(90deg, #fff, #555, #fff);
+}
+
+.fade-line5:before {
+    content: "مناطق گردشگری";
+    display: inline-block;
+    position: relative;
+    top: -34px;
+    font-size: 1.5em;
+    padding: 19px 1.75em;
+    background-size: 90px 90px;
+    height: 50px;
+    background-color: white;
+    right: 50%;
+    transform: translateX(50%);
+    font-family: iransanse;
+}
+
+.post {
+    background-color: #f6f6f6;
+    margin-bottom: 20px;
+    padding: 8px;
+    display: inline-block;
+    position: relative;
+}
+
+.post img {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 10px;
+}
+
+.post p {
+    font-family: iransanse;
+    padding: 0px 8px;
+}
+
+.post span {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 9999999;
+    right: 0;
+    background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.6), transparent);
+    padding: 10px;
+    color: #fff;
+}
+
+/*hotel/*
+gdgdgd
+ */
+.hotel {
+    background-color: #f3f4f6;
+    padding: 10px;
+}
+
+.fade-line2 {
+    margin: 65px 0;
+    height: 2px;
+    background: #555555;
+    background: linear-gradient(90deg, #fff, #555, #fff);
+}
+
+.fade-line2:before {
+    content: " هتل های افغانستان";
+    display: inline-block;
+    position: relative;
+    top: -34px;
+    font-size: 1.5em;
+    padding: 19px 1.75em;
+    background-size: 90px 90px;
+    height: 50px;
+    background-color: #f3f4f6;
+    right: 50%;
+    transform: translateX(50%);
+    font-family: iransanse;
+}
+
+.fade-line3 {
+    margin: 65px 0;
+    height: 2px;
+    background: #555555;
+    background: linear-gradient(90deg, #fff, #555, #fff);
+}
+
+.fade-line3:before {
+    content: "اطلاعات ورود کاربر";
+    display: inline-block;
+    position: relative;
+    top: -34px;
+    font-size: 1.5em;
+    padding: 19px 1.75em;
+    background-size: 90px 90px;
+    height: 50px;
+    background-color: #fff;
+    right: 50%;
+    transform: translateX(50%);
+    font-family: iransanse;
+}
+
+.fade-line4 {
+    margin: 65px 0;
+    height: 2px;
+    background: #555555;
+    background: -webkit-gradient(linear, 0 0, 100% 0, from(#f3f4f6), to(#f3f4f6), color-stop(50%, #555555));
+}
+
+.fade-line4:before {
+    content: "عضویت در وب سایت";
+    display: inline-block;
+    position: relative;
+    top: -34px;
+    font-size: 1.5em;
+    padding: 19px 1.75em;
+    background-size: 90px 90px;
+    height: 50px;
+    background-color: #fff;
+    right: 50%;
+    transform: translateX(50%);
+    font-family: iransanse;
+}
+
+.post-color {
+    background-color: white;
+    box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.5);
+}
+
+.footer {
+    background-color: #c8cacd;
+    padding: 20px;
+    border-top: 1px solid #ec802b;
+    font-family: iransanse;
+}
+
+.contact-us ul {
+    list-style: none;
+    padding: 10px;
+}
+
+.contact-us ul li {
+    display: inline-block;
+}
+
+.contact-us ul li a {
+    font-size: x-large;
+    padding-top: 10px;
+}
+
+.footer-bottom {
+    padding: 10px;
+    background-color: #d1d3d6;
+    border-top: 1px solid #eaeaea;
+    text-align: left;
+}
+
+.accounts {
+    margin: 40px 0;
+}
+
+.accounts label, .accounts input {
+    display: block;
+    margin: 10px 0;
+}
+
+.accounts input:not([type=submit]) {
+    width: 100%;
+    height: 35px;
+    text-align: center;
+}
+
+.accounts input[type=submit] {
+    background-color: #019ee1;
+    border: none;
+    padding: 10px 40px;
+    text-align: center;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.error {
+    width: 300px;
+    color: #f00;
+    border: 1px solid #f00;
+    display: block;
+    text-align: center;
+    padding: 10px 0;
+    margin: 10px auto;
+    font-size: small;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.margin-h {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.title {
+    background: #eee;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+    padding: 15px;
+    font-size: large;
+}
+
+.rslides_nav {
+    position: absolute;
+    z-index: 999;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 100% 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: x-large;
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;
+}
+
+.prev {
+    left: 0;
+}
+
+.hotel-info {
+    border: 1px solid #ddd;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.post-content {
+    border: 1px solid #ddd;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.hotel-info div {
+    width: 50%;
+    display: inline-block;
+    margin: 10px 0;
+    padding: 5px 0;
+}
+
+.post-content div {
+    margin: 10px 0;
+    padding: 5px;
+    text-align: justify;
+}
+
+@media (max-width: 768px) {
+    .hotel-info div {
+        width: 100%;
+    }
+}
+
+.hotel-info strong {
+    border-right: 6px solid #019ee1;
+    padding-right: 6px;
+}
+
+.dashed-title {
+    text-align: center;
+    padding: 15px;
+    border: 2px dashed #ddd;
+    margin: 15px 0;
+}
+
+.like-post {
+    background-color: #ff6f54;
+    color: #fff;
+    padding: 15px 20px;
+    display: inline-block;
+    border-radius: 4px;
+    float: left;
+}

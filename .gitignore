@@ -1,0 +1,13 @@
+# macOS stuff
+.DS_Store
+__MACOSX/
+
+# IDE
+.idea/
+.vscode/
+
+# uploads (optional)
+uploads/
+
+# system files
+Thumbs.db

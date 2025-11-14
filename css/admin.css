@@ -1,0 +1,250 @@
+@font-face {
+    src: url("../fonts/IRANSans.ttf");
+    font-family: iransanse;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: iransanse !important;
+}
+
+.col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9 {
+    float: right !important;
+}
+
+.center {
+    width: 1000px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.headerTop {
+    background-color: #f3f4f6;
+}
+
+.headerTop ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    /*overflow: hidden;*/
+    /*background-color: #f3f4f6;*/
+}
+
+.headerTop ul li a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #555555;
+    font-family: iransanse;
+    /*border-right: 1px solid #ddd;*/
+}
+
+div.headerTop ul li a :last-of-type {
+    border: none;
+}
+
+
+@media (min-width: 768px) {
+    .headerTop ul li {
+        display: inline-block;
+        border-right: 1px solid #ddd;
+    }
+
+    .headerTop ul li:first-child {
+        border: none;
+    }
+
+    .headerTop ul li a {
+        padding: 12px 12px;
+        transition: all 0.5s;
+    }
+
+    .headerTop ul li a:hover {
+        color: #000000;
+    }
+
+    .menu ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    .menu ul li {
+        display: inline-block;
+    }
+
+    .menu ul li a {
+        display: block;
+        padding: 25px 15px;
+        transition: all 0.5s;
+    }
+
+    .menu ul li:hover {
+        /*border-bottom: 2px solid #019ee1;*/
+    }
+
+    .menu ul li a:hover {
+        color: #019ee1;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    .menu {
+        border-bottom: 1px solid #ddd;
+        border-top: 1px solid #ddd;
+    }
+
+    .menu .submenu{
+        display: none;
+    }
+
+    .menu ul li:hover .submenu{
+        display: block;
+        position: absolute;
+        z-index: 999999;
+        width: 200px;
+        text-align: center;
+    }
+
+    .submenu>li{
+        display: block !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .headerTop ul li a {
+        display: block;
+        text-align: center;
+        padding: 8px;
+        border-bottom: 1px solid #dddddd;
+        transition: all 0.5s;
+        /*float: none;*/
+    }
+
+    .headerTop form input[type=search], .headerTop button {
+        display: none;
+    }
+
+    .center {
+        width: 100%;
+    }
+
+    .headerTop ul li a:hover {
+        background-color: #eaebed;
+    }
+
+    .menu ul {
+        padding: 18px 2px;
+    }
+
+    .menu ul li {
+        display: none;
+        padding: 4px 0px;
+    }
+
+    .menu ul li:hover {
+        background-color: #eff4ff;
+    }
+
+    .logo-pic {
+        width: 90px;
+        position: absolute;
+        top: -7px;
+        left: 24px;
+    }
+
+    .menu ul li a {
+        padding: 10px 22px;
+    }
+
+    .menu-btn {
+        position: absolute;
+        top: 0px;
+        color: #555555;
+        padding: 2px 22px;
+        font-size: large;
+    }
+
+    .menu {
+        box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.1);
+    }
+}
+
+.headerTop form input[type=search] {
+    position: absolute;
+    padding: 6px;
+    border: none;
+    outline: none;
+    left: 34px;
+    top: 6px;
+    border-radius: 3px;
+}
+
+.headerTop button {
+    padding: 4px 9px;
+    background: #f3f4f6;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    left: 0px;
+    top: 6px;
+}
+
+.dashed-title{
+    text-align: center;
+    padding: 15px;
+    border: 2px dashed #ddd;
+    margin: 15px 0;
+    background: aliceblue;
+}
+
+.admin-link {
+    width: 100%;
+    background: #eee;
+    padding: 30px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    color: #777;
+    text-align: center;
+    margin:7px 0;
+}
+
+.admin-link:hover{
+    text-decoration: none;
+}
+
+.post{
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin:10px 0;
+    border-right:4px solid #019ee1;
+    text-align: justify;
+}
+
+.margin-h{
+    margin:5px 0;
+}
+
+.back{
+    float: left;
+    font-size: small;
+    margin-top: -6px;
+}
+
+.text-left{
+    direction:ltr;
+    text-align: left;
+}
+
+.pull-left{
+    float: left;
+}
+
+.border{
+    border: 1px solid #ddd;
+    border-radius: 5px !important;
+    padding: 15px;
+}
